@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/hello.js",
+    "start": "node dist/*.js",
     "dev": "tsc --watch"
   },
   "devDependencies": {
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
   }
 }
